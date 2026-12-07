@@ -8,7 +8,7 @@
 
 **Fecha inicio:** 04/12/2026
 
-**fuente de datos**: Los archivos que se muestran en el script integrados en la carpeta data fueron obtenidos de la liga "[drive.google.com/drive/folders/1nXx_RygsvRdcyNzK5tWJ9-qvcU8tho_0](https://drive.google.com/drive/folders/1nXx_RygsvRdcyNzK5tWJ9-qvcU8tho_0)". (fecha 04/12/2026)
+**fuente de datos**: Los archivos que se muestran en el script integrados en la carpeta data fueron obtenidos de la liga "<span style="color: #ffff00;">link en env</span>". (fecha 04/12/2026)
 
 ## Registro BIT-001
 
