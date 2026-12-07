@@ -2,3 +2,5 @@
 *.sav
 *.venv
 *.env
+*.pdf
+*.docx
