@@ -189,3 +189,37 @@ El resultado de la funcion que nos ayuda a ver los valores internos de esta vari
 * Preguntar sobre si los valores en diccionario de un archivo son los mismos para todo el grupo.
 * Preguntar si todos los folios son unicos o existe la posibilidad de que los duplicados si representen el mismo caso.
 * Existen dos variables que al parecer hacen referencia al folio. Preguntar si estas dos variables en conjunto son la variable Folio ya que en una exploracion manual los vacios de una variable se encuentran en la otra variable.
+
+## Registro BIT-003
+
+08/12/2026 y 09/12/2026
+
+Segun la reunion de ayer con la Mtra. Alma la recomendacion para no decir la instruccion es que debemos de trabajar archivo por archivo, tambien la Mtra nos confirmo basicamente que el formato de entrevista inicial se puede manejar como un diccionario (sin nombre de la variable). Mi recomendacion al Ing. Carter fue que debemos de realizar una minuta confirmando todo lo que nos menciono ayer para poder justificar nuestras decisiones y el tiempo que le debemos de dedicar.
+
+Comenzamos con la instruccion de trabajar archivo por archivo, se comenzara por los formatos mas antiguos hasta llegar al 3.0.
+
+**Etapa:** Desarrollo de limpieza
+
+**Script:** 2)_F1_2004
+
+**Situación identificada:** Manejo de variables
+
+1. La variable de referencia a <span style="color: #ff0000;">escolaridad </span>(escolar, escolar2, escolar1) no se conoce como se trasforma para los reportes. (Solicitar información)
+2. La variable de referencia a <span style="color: #ff0000;">ocupacion </span>(ocupa2, ocupa1, ocupaci) no se conoce como se transforma para los reportes. (Solicitar información). Ocupaci parece ser una variable compuesta que tiene valores parecidos a los que se reportan.
+3. ![1796755785714](image/Bitacora/1796755785714.png)  Se desconoce el significado de estas variables. (Solicitar informacion)
+4. <span style="color: #ff0000;">tab1ec</span>, <span style="color: #ff0000;">tab2ec</span> valor numero que se desconoce su significado. (Solicitar informacion)
+5. Al parecer no estan las variables de edad de consumo desde mariguana.
+6. No se encontro Abstinencia para ninguna sustancia, (Solicitar informacion)
+7. No se encontro Formas de Administracion para ninguna sustancia. (Solicitar informacion)
+8. No se encontro Frecuencia para ninguna sustancia. (Solicitar informacion)
+9. No se encontro Uso combinado de drogas. (Solicitar informacion)
+10. No se encontro Ultimo mes para las sustancias, sin embargo al parecer hay variables que tienen el sufijo um que parece hacer referencia a las sustancias pero no estan completas. (Solicitar informacion)
+11. No se encontro Ultimo Año. (Preguntar como se construye)
+
+**Decisión tomada:** Las variables se han trabajado con base en el diccionario de datos segun el formato de entrevista y confirmando con el archivo .sav
+
+**Justificación:** **Instrucciones superiores.**
+
+**Alternativa descartada:**Rescatar la informacion y tratar de homologar los sistemas para solo trabajar 3 archivos grandes.
+
+**Código implementado:**
