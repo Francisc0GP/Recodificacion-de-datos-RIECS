@@ -347,6 +347,78 @@ def Explore_data(df):
     # print(f'Suma de valores nulos en EdadInicioOtrasDrogasALUCyDISO: {df["alu5e"].isna().sum()}')
     print(f'Suma de valores nulos en UltimoConsumoOtrasDrogasALUCyDISO: {df["alu5uc"].isna().sum()}, Valores: {df["alu5uc"].unique()} ')
 
+    print(f'Suma de valores nulos en Benzodiacepinas: {df["dep1av"].isna().sum()}, Valores: {df["dep1av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioBenzodiacepinas: {df["dep1e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoBenzodiacepinas: {df["dep1uc"].isna().sum()}, Valores: {df["dep1uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvRohypnol: {df["dep2av"].isna().sum()}, Valores: {df["dep2av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioRohypnol: {df["dep2e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoRohypnol: {df["dep2uc"].isna().sum()}, Valores: {df["dep2uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvBarbituricos: {df["dep3av"].isna().sum()}, Valores: {df["dep3av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioBarbituricos: {df["dep3e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoBarbituricos: {df["dep3uc"].isna().sum()}, Valores: {df["dep3uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvSedantesHipnoticos: {df["dep4av"].isna().sum()}, Valores: {df["dep4av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioSedantesHipnoticos: {df["dep4e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoSedantesHipnoticos: {df["dep4uc"].isna().sum()}, Valores: {df["dep4uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvGHB: {df["dep5av"].isna().sum()}, Valores: {df["dep5av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioGHB: {df["dep5e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoGHB: {df["dep5uc"].isna().sum()}, Valores: {df["dep5uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvOtrosDepresores: {df["dep6av"].isna().sum()}, Valores: {df["dep6av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioOtrosDepresores: {df["dep6e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoOtrosDepresores: {df["dep6uc"].isna().sum()}, Valores: {df["dep6uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvOpio: {df["opi1av"].isna().sum()}, Valores: {df["opi1av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioOpio: {df["opi1e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoOpio: {df["opi1uc"].isna().sum()}, Valores: {df["opi1uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvMorfina: {df["opi2av"].isna().sum()}, Valores: {df["opi2av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioMorfina: {df["opi2e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoMorfina: {df["opi2uc"].isna().sum()}, Valores: {df["opi2uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvOrigenNatural: {df["opi3av"].isna().sum()}, Valores: {df["opi3av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioOrigenNatural: {df["opi3e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoOrigenNatural: {df["opi3uc"].isna().sum()}, Valores: {df["opi3uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvMetanfetaminaBlanca: {df["opi4av"].isna().sum()}, Valores: {df["opi4av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioMetanfetaminaBlanca: {df["opi4e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoMetanfetaminaBlanca: {df["opi4uc"].isna().sum()}, Valores: {df["opi4uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvMetanfetaminaNegra: {df["opi5av"].isna().sum()}, Valores: {df["opi5av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioMetanfetaminaNegra: {df["opi5e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoMetanfetaminaNegra: {df["opi5uc"].isna().sum()}, Valores: {df["opi5uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvSinteticos: {df["opi6av"].isna().sum()}, Valores: {df["opi6av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioSinteticos: {df["opi6e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoSinteticos: {df["opi6uc"].isna().sum()}, Valores: {df["opi6uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvUtilidadMedica: {df["osu1av"].isna().sum()}, Valores: {df["osu1av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioUtilidadMedica: {df["osu1e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoUtilidadMedica: {df["osu1uc"].isna().sum()}, Valores: {df["osu1uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvNitritos: {df["osu2av"].isna().sum()}, Valores: {df["osu2av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioNitritos: {df["osu2e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoNitritos: {df["osu2uc"].isna().sum()}, Valores: {df["osu2uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvDrogasInteligentes: {df["osu3av"].isna().sum()}, Valores: {df["osu3av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioDrogasInteligentes: {df["osu3e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoDrogasInteligentes: {df["osu3uc"].isna().sum()}, Valores: {df["osu3uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvEsteroidesAnabolicos: {df["osu4av"].isna().sum()}, Valores: {df["osu4av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioEsteroidesAnabolicos: {df["osu4e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoEsteroidesAnabolicos: {df["osu4uc"].isna().sum()}, Valores: {df["osu4uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvOSANoClasificadas: {df["osu5av"].isna().sum()}, Valores: {df["osu5av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioOSANoClasificadas: {df["osu5e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoOSANoClasificadas: {df["osu5uc"].isna().sum()}, Valores: {df["osu5uc"].unique()} ')
+
+    print(f'Suma de valores nulos en AvOSANoEspecificadas: {df["osu6av"].isna().sum()}, Valores: {df["osu6av"].unique()} ')
+    # print(f'Suma de valores nulos en EdadInicioOSANoEspecificadas: {df["osu6e"].isna().sum()}')
+    print(f'Suma de valores nulos en UltimoConsumoOSANoEspecificadas: {df["osu6uc"].isna().sum()}, Valores: {df["osu6uc"].unique()} ')
+
     print(f'Suma de valores nulos en Problemas de salud: {df["prob1"].isna().sum()}, Valores: {df["prob1"].unique()} ')
     print(f'Suma de valores nulos en Accidentes o lesiones: {df["prob2"].isna().sum()}, Valores: {df["prob2"].unique()} ')
     print(f'Suma de valores nulos en Problemas familiares: {df["prob3"].isna().sum()}, Valores: {df["prob3"].unique()} ')
@@ -433,6 +505,42 @@ Suma de valores nulos en AvKetamina: 0, Valores: [2 1]
 Suma de valores nulos en UltimoConsumoKetamina: 0, Valores: [0 4 1 3] 
 Suma de valores nulos en AvOtrasDrogasALUCyDISO: 0, Valores: [2 1] 
 Suma de valores nulos en UltimoConsumoOtrasDrogasALUCyDISO: 0, Valores: [0 4 2 1 3] 
+Suma de valores nulos en Benzodiacepinas: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoBenzodiacepinas: 0, Valores: [0 3 2 4 1] 
+Suma de valores nulos en AvRohypnol: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoRohypnol: 0, Valores: [0 2 3 4 1] 
+Suma de valores nulos en AvBarbituricos: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoBarbituricos: 0, Valores: [0 2 3 1 4] 
+Suma de valores nulos en AvSedantesHipnoticos: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoSedantesHipnoticos: 0, Valores: [0 4 2 1 3] 
+Suma de valores nulos en AvGHB: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoGHB: 0, Valores: [0 4] 
+Suma de valores nulos en AvOtrosDepresores: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoOtrosDepresores: 0, Valores: [0 4 2 1 3] 
+Suma de valores nulos en AvOpio: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoOpio: 0, Valores: [0 4 2 1 3] 
+Suma de valores nulos en AvMorfina: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoMorfina: 0, Valores: [0 4 1 3 2] 
+Suma de valores nulos en AvOrigenNatural: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoOrigenNatural: 0, Valores: [0 4] 
+Suma de valores nulos en AvMetanfetaminaBlanca: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoMetanfetaminaBlanca: 0, Valores: [0 4 1 3 2] 
+Suma de valores nulos en AvMetanfetaminaNegra: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoMetanfetaminaNegra: 0, Valores: [0 4 1 3 2] 
+Suma de valores nulos en AvSinteticos: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoSinteticos: 0, Valores: [0 3 1 2 4] 
+Suma de valores nulos en AvUtilidadMedica: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoUtilidadMedica: 0, Valores: [0 3 4 2 1] 
+Suma de valores nulos en AvNitritos: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoNitritos: 0, Valores: [0 1 4 3] 
+Suma de valores nulos en AvDrogasInteligentes: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoDrogasInteligentes: 0, Valores: [0 3 4] 
+Suma de valores nulos en AvEsteroidesAnabolicos: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoEsteroidesAnabolicos: 0, Valores: [0 4] 
+Suma de valores nulos en AvOSANoClasificadas: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoOSANoClasificadas: 0, Valores: [0 3 1 4 2] 
+Suma de valores nulos en AvOSANoEspecificadas: 0, Valores: [2 1] 
+Suma de valores nulos en UltimoConsumoOSANoEspecificadas: 0, Valores: [0 1 3 4 2] 
 Suma de valores nulos en Problemas de salud: 0, Valores: [0 1] 
 Suma de valores nulos en Accidentes o lesiones: 0, Valores: [0 1] 
 Suma de valores nulos en Problemas familiares: 0, Valores: [0 1] 
@@ -442,7 +550,35 @@ Suma de valores nulos en Problemas psicologicos: 0, Valores: [0 1]
 Suma de valores nulos en Problemas legales: 0, Valores: [0 1] 
 Suma de valores nulos en Conducta antisocial o delictiva: 0, Valores: [0 1] 
 Suma de valores nulos en Otros problemas: 0, Valores: [0 1] 
-Suma de valores nulos en Tipo Uso de drogas: 0, Valores: [2 3 4 9 0 5 1]
+Suma de valores nulos en Tipo Uso de drogas: 0, Valores: [2 3 4 9 0 5 1] 
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:591: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['UltimoConsumoEsteroidesAnabolicos'] = df['osu4uc']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:593: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['AvOSANoClasificadas'] = df['osu5av']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:595: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['UltimoConsumoOSANoClasificadas'] = df['osu5uc']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:597: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['AvOSANoEspecificadas'] = df['osu6av']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:599: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['UltimoConsumoOSANoEspecificadas'] = df['osu6uc']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:601: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasSalud'] = df['prob1']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:602: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasAccidentesLesiones'] = df['prob2']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:603: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasFamiliares'] = df['prob3']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:604: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasEscolares'] = df['prob4']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:605: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasLaborales'] = df['prob5']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:606: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasPsicologicos'] = df['prob6']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:607: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ProblemasLegales'] = df['prob7']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:608: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['ConductaAntisocialDelictiva'] = df['prob8']
+C:\Users\franc\AppData\Local\Temp\ipykernel_4672\885479436.py:609: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  new_df['OtrosProblemas'] = df['prob9']
 ```
 
 Este es el resultado que se obtiene, en lo que debemos de prestar atencion es en que no tenga vacios y los valores que contiene la variable sean los que se presentan en el diccionario que se puede obtener del archivo <span style="color: #ff9900;">.sav</span>. Aparentemente en esta exploracion no hay ningun problema para empezar a trabajar el nuevo df.
@@ -774,6 +910,78 @@ def create_new_df(df):
     # new_df['EdadInicioOtrasDrogasALUCyDISO'] = df['alu5e']
     new_df['UltimoConsumoOtrasDrogasALUCyDISO'] = df['alu5uc']
 
+    new_df['AvBenzodiacepinas'] = df['dep1av']
+    # new_df['EdadInicioBenzodiacepinas'] = df['dep1e']
+    new_df['UltimoConsumoBenzodiacepinas'] = df['dep1uc']
+
+    new_df['AvRohypnol'] = df['dep2av']
+    # new_df['EdadInicioRohypnol'] = df['dep2e']
+    new_df['UltimoConsumoRohypnol'] = df['dep2uc']
+
+    new_df['AvBarbituricos'] = df['dep3av']
+    # new_df['EdadInicioBarbituricos'] = df['dep3e']
+    new_df['UltimoConsumoBarbituricos'] = df['dep3uc']
+
+    new_df['AvSedantesHipnoticos'] = df['dep4av']
+    # new_df['EdadInicioSedantesHipnoticos'] = df['dep4e']
+    new_df['UltimoConsumoSedantesHipnoticos'] = df['dep4uc']
+
+    new_df['AvGHB'] = df['dep5av']
+    # new_df['EdadInicioGHB'] = df['dep5e']
+    new_df['UltimoConsumoGHB'] = df['dep5uc']
+
+    new_df['AvOtrosDepresores'] = df['dep6av']
+    # new_df['EdadInicioOtrosDepresores'] = df['dep6e']
+    new_df['UltimoConsumoOtrosDepresores'] = df['dep6uc']
+
+    new_df['AvOpio'] = df['opi1av']
+    # new_df['EdadInicioOpio'] = df['opi1e']
+    new_df['UltimoConsumoOpio'] = df['opi1uc']
+
+    new_df['AvMorfina'] = df['opi2av']
+    # new_df['EdadInicioMorfina'] = df['opi2e']
+    new_df['UltimoConsumoMorfina'] = df['opi2uc']
+
+    new_df['AvOrigenNatural'] = df['opi3av']
+    # new_df['EdadInicioOrigenNatural'] = df['opi3e']
+    new_df['UltimoConsumoOrigenNatural'] = df['opi3uc']
+
+    new_df['AvMetanfetaminaBlanca'] = df['opi4av']
+    # new_df['EdadInicioMetanfetaminaBlanca'] = df['opi4e']
+    new_df['UltimoConsumoMetanfetaminaBlanca'] = df['opi4uc']
+
+    new_df['AvMetanfetaminaNegra'] = df['opi5av']
+    # new_df['EdadInicioMetanfetaminaNegra'] = df['opi5e']
+    new_df['UltimoConsumoMetanfetaminaNegra'] = df['opi5uc']
+
+    new_df['AvSinteticos'] = df['opi6av']
+    # new_df['EdadInicioSinteticos'] = df['opi6e']
+    new_df['UltimoConsumoSinteticos'] = df['opi6uc']
+
+    new_df['AvUtilidadMedica'] = df['osu1av']
+    # new_df['EdadInicioUtilidadMedica'] = df['osu1e']
+    new_df['UltimoConsumoUtilidadMedica'] = df['osu1uc']
+
+    new_df['AvNitritos'] = df['osu2av']
+    # new_df['EdadInicioNitritos'] = df['osu2e']
+    new_df['UltimoConsumoNitritos'] = df['osu2uc']
+
+    new_df['AvDrogasInteligentes'] = df['osu3av']
+    # new_df['EdadInicioDrogasInteligentes'] = df['osu3e']
+    new_df['UltimoConsumoDrogasInteligentes'] = df['osu3uc']
+
+    new_df['AvEsteroidesAnabolicos'] = df['osu4av']
+    # new_df['EdadInicioEsteroidesAnabolicos'] = df['osu4e']
+    new_df['UltimoConsumoEsteroidesAnabolicos'] = df['osu4uc']
+
+    new_df['AvOSANoClasificadas'] = df['osu5av']
+    # new_df['EdadInicioOSANoClasificadas'] = df['osu5e']
+    new_df['UltimoConsumoOSANoClasificadas'] = df['osu5uc']
+
+    new_df['AvOSANoEspecificadas'] = df['osu6av']
+    # new_df['EdadInicioOSANoEspecificadas'] = df['osu6e']
+    new_df['UltimoConsumoOSANoEspecificadas'] = df['osu6uc']
+
     new_df['ProblemasSalud'] = df['prob1']
     new_df['ProblemasAccidentesLesiones'] = df['prob2']
     new_df['ProblemasFamiliares'] = df['prob3']
@@ -975,7 +1183,114 @@ def Recodify_data(new_df):
     # new_df['EdadInicioOtrasDrogasALUCyDISO'] = pd.to_numeric(new_df['EdadInicioOtrasDrogasALUCyDISO'], errors='coerce')
     new_df['UltimoConsumoOtrasDrogasALUCyDISO'] = new_df['UltimoConsumoOtrasDrogasALUCyDISO'].astype('category')
     new_df['UltimoConsumoOtrasDrogasALUCyDISO'] = new_df['UltimoConsumoOtrasDrogasALUCyDISO'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
-  
+
+    new_df['AvBenzodiacepinas'] = pd.to_numeric(new_df['AvBenzodiacepinas'], errors='coerce')
+    new_df['AvBenzodiacepinas'] = new_df['AvBenzodiacepinas'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioBenzodiacepinas'] = pd.to_numeric(new_df['EdadInicioBenzodiacepinas'], errors='coerce')
+    new_df['UltimoConsumoBenzodiacepinas'] = new_df['UltimoConsumoBenzodiacepinas'].astype('category')
+    new_df['UltimoConsumoBenzodiacepinas'] = new_df['UltimoConsumoBenzodiacepinas'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvRohypnol'] = pd.to_numeric(new_df['AvRohypnol'], errors='coerce')
+    new_df['AvRohypnol'] = new_df['AvRohypnol'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioRohypnol'] = pd.to_numeric(new_df['EdadInicioRohypnol'], errors='coerce')
+    new_df['UltimoConsumoRohypnol'] = new_df['UltimoConsumoRohypnol'].astype('category')
+    new_df['UltimoConsumoRohypnol'] = new_df['UltimoConsumoRohypnol'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvBarbituricos'] = pd.to_numeric(new_df['AvBarbituricos'], errors='coerce')
+    new_df['AvBarbituricos'] = new_df['AvBarbituricos'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioBarbituricos'] = pd.to_numeric(new_df['EdadInicioBarbituricos'], errors='coerce')
+    new_df['UltimoConsumoBarbituricos'] = new_df['UltimoConsumoBarbituricos'].astype('category')
+    new_df['UltimoConsumoBarbituricos'] = new_df['UltimoConsumoBarbituricos'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvSedantesHipnoticos'] = pd.to_numeric(new_df['AvSedantesHipnoticos'], errors='coerce')
+    new_df['AvSedantesHipnoticos'] = new_df['AvSedantesHipnoticos'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioSedantesHipnoticos'] = pd.to_numeric(new_df['EdadInicioSedantesHipnoticos'], errors='coerce')
+    new_df['UltimoConsumoSedantesHipnoticos'] = new_df['UltimoConsumoSedantesHipnoticos'].astype('category')
+    new_df['UltimoConsumoSedantesHipnoticos'] = new_df['UltimoConsumoSedantesHipnoticos'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvGHB'] = pd.to_numeric(new_df['AvGHB'], errors='coerce')
+    new_df['AvGHB'] = new_df['AvGHB'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioGHB'] = pd.to_numeric(new_df['EdadInicioGHB'], errors='coerce')
+    new_df['UltimoConsumoGHB'] = new_df['UltimoConsumoGHB'].astype('category')
+    new_df['UltimoConsumoGHB'] = new_df['UltimoConsumoGHB'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvOtrosDepresores'] = pd.to_numeric(new_df['AvOtrosDepresores'], errors='coerce')
+    new_df['AvOtrosDepresores'] = new_df['AvOtrosDepresores'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioOtrosDepresores'] = pd.to_numeric(new_df['EdadInicioOtrosDepresores'], errors='coerce')
+    new_df['UltimoConsumoOtrosDepresores'] = new_df['UltimoConsumoOtrosDepresores'].astype('category')
+    new_df['UltimoConsumoOtrosDepresores'] = new_df['UltimoConsumoOtrosDepresores'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvOpio'] = pd.to_numeric(new_df['AvOpio'], errors='coerce')
+    new_df['AvOpio'] = new_df['AvOpio'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioOpio'] = pd.to_numeric(new_df['EdadInicioOpio'], errors='coerce')
+    new_df['UltimoConsumoOpio'] = new_df['UltimoConsumoOpio'].astype('category')
+    new_df['UltimoConsumoOpio'] = new_df['UltimoConsumoOpio'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvMorfina'] = pd.to_numeric(new_df['AvMorfina'], errors='coerce')
+    new_df['AvMorfina'] = new_df['AvMorfina'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioMorfina'] = pd.to_numeric(new_df['EdadInicioMorfina'], errors='coerce')
+    new_df['UltimoConsumoMorfina'] = new_df['UltimoConsumoMorfina'].astype('category')
+    new_df['UltimoConsumoMorfina'] = new_df['UltimoConsumoMorfina'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvOrigenNatural'] = pd.to_numeric(new_df['AvOrigenNatural'], errors='coerce')
+    new_df['AvOrigenNatural'] = new_df['AvOrigenNatural'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioOrigenNatural'] = pd.to_numeric(new_df['EdadInicioOrigenNatural'], errors='coerce')
+    new_df['UltimoConsumoOrigenNatural'] = new_df['UltimoConsumoOrigenNatural'].astype('category')
+    new_df['UltimoConsumoOrigenNatural'] = new_df['UltimoConsumoOrigenNatural'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvMetanfetaminaBlanca'] = pd.to_numeric(new_df['AvMetanfetaminaBlanca'], errors='coerce')
+    new_df['AvMetanfetaminaBlanca'] = new_df['AvMetanfetaminaBlanca'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioMetanfetaminaBlanca'] = pd.to_numeric(new_df['EdadInicioMetanfetaminaBlanca'], errors='coerce')
+    new_df['UltimoConsumoMetanfetaminaBlanca'] = new_df['UltimoConsumoMetanfetaminaBlanca'].astype('category')
+    new_df['UltimoConsumoMetanfetaminaBlanca'] = new_df['UltimoConsumoMetanfetaminaBlanca'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvMetanfetaminaNegra'] = pd.to_numeric(new_df['AvMetanfetaminaNegra'], errors='coerce')
+    new_df['AvMetanfetaminaNegra'] = new_df['AvMetanfetaminaNegra'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioMetanfetaminaNegra'] = pd.to_numeric(new_df['EdadInicioMetanfetaminaNegra'], errors='coerce')
+    new_df['UltimoConsumoMetanfetaminaNegra'] = new_df['UltimoConsumoMetanfetaminaNegra'].astype('category')
+    new_df['UltimoConsumoMetanfetaminaNegra'] = new_df['UltimoConsumoMetanfetaminaNegra'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvSinteticos'] = pd.to_numeric(new_df['AvSinteticos'], errors='coerce')
+    new_df['AvSinteticos'] = new_df['AvSinteticos'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioSinteticos'] = pd.to_numeric(new_df['EdadInicioSinteticos'], errors='coerce')
+    new_df['UltimoConsumoSinteticos'] = new_df['UltimoConsumoSinteticos'].astype('category')
+    new_df['UltimoConsumoSinteticos'] = new_df['UltimoConsumoSinteticos'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvUtilidadMedica'] = pd.to_numeric(new_df['AvUtilidadMedica'], errors='coerce')
+    new_df['AvUtilidadMedica'] = new_df['AvUtilidadMedica'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioUtilidadMedica'] = pd.to_numeric(new_df['EdadInicioUtilidadMedica'], errors='coerce')
+    new_df['UltimoConsumoUtilidadMedica'] = new_df['UltimoConsumoUtilidadMedica'].astype('category')
+    new_df['UltimoConsumoUtilidadMedica'] = new_df['UltimoConsumoUtilidadMedica'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvNitritos'] = pd.to_numeric(new_df['AvNitritos'], errors='coerce')
+    new_df['AvNitritos'] = new_df['AvNitritos'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioNitritos'] = pd.to_numeric(new_df['EdadInicioNitritos'], errors='coerce')
+    new_df['UltimoConsumoNitritos'] = new_df['UltimoConsumoNitritos'].astype('category')
+    new_df['UltimoConsumoNitritos'] = new_df['UltimoConsumoNitritos'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvDrogasInteligentes'] = pd.to_numeric(new_df['AvDrogasInteligentes'], errors='coerce')
+    new_df['AvDrogasInteligentes'] = new_df['AvDrogasInteligentes'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioDrogasInteligentes'] = pd.to_numeric(new_df['EdadInicioDrogasInteligentes'], errors='coerce')
+    new_df['UltimoConsumoDrogasInteligentes'] = new_df['UltimoConsumoDrogasInteligentes'].astype('category')
+    new_df['UltimoConsumoDrogasInteligentes'] = new_df['UltimoConsumoDrogasInteligentes'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvEsteroidesAnabolicos'] = pd.to_numeric(new_df['AvEsteroidesAnabolicos'], errors='coerce')
+    new_df['AvEsteroidesAnabolicos'] = new_df['AvEsteroidesAnabolicos'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioEsteroidesAnabolicos'] = pd.to_numeric(new_df['EdadInicioEsteroidesAnabolicos'], errors='coerce')
+    new_df['UltimoConsumoEsteroidesAnabolicos'] = new_df['UltimoConsumoEsteroidesAnabolicos'].astype('category')
+    new_df['UltimoConsumoEsteroidesAnabolicos'] = new_df['UltimoConsumoEsteroidesAnabolicos'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvOSANoClasificadas'] = pd.to_numeric(new_df['AvOSANoClasificadas'], errors='coerce')
+    new_df['AvOSANoClasificadas'] = new_df['AvOSANoClasificadas'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioOSANoClasificadas'] = pd.to_numeric(new_df['EdadInicioOSANoClasificadas'], errors='coerce')
+    new_df['UltimoConsumoOSANoClasificadas'] = new_df['UltimoConsumoOSANoClasificadas'].astype('category')
+    new_df['UltimoConsumoOSANoClasificadas'] = new_df['UltimoConsumoOSANoClasificadas'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
+
+    new_df['AvOSANoEspecificadas'] = pd.to_numeric(new_df['AvOSANoEspecificadas'], errors='coerce')
+    new_df['AvOSANoEspecificadas'] = new_df['AvOSANoEspecificadas'].map({1:'Si', 2:'No'}).astype('category')
+    # new_df['EdadInicioOSANoEspecificadas'] = pd.to_numeric(new_df['EdadInicioOSANoEspecificadas'], errors='coerce')
+    new_df['UltimoConsumoOSANoEspecificadas'] = new_df['UltimoConsumoOSANoEspecificadas'].astype('category')
+    new_df['UltimoConsumoOSANoEspecificadas'] = new_df['UltimoConsumoOSANoEspecificadas'].map({0: 'Sin Informacion', 1: 'Mismo dia o anterior', 2: 'De 2 a 7 dias', 3: 'De 8 a 30 dias', 4: 'Mas de 30', 9: 'Sin Informacion'}).astype('category')
 
     new_df['ProblemasSalud'] = pd.to_numeric(new_df['ProblemasSalud'], errors='coerce')
     new_df['ProblemasSalud'] = new_df['ProblemasSalud'].map({1:'Si', 0:'No'}).astype('category')
@@ -1052,3 +1367,52 @@ def main():
 ```
 
 Por ultimo Creamos las variables que se necesitan para el RIECS-SM sin embargo aun faltarian las variables que se resaltan en el archivo de <span style="color: #4a86e8;">Variables.md</span>. Seguimos en espera de la instruccion por parte del ing. Carter. Como ultimo proceso en este script se crea el archivo <span style="color: #ff9900;">2)_2004_process.csv</span> con la informacion trabajada
+
+## Registro BIT-004
+
+14/12/2026
+
+**Etapa:** Desarrollo de limpieza
+
+**Script:** 3)F1_2005A_1
+
+**Situación identificada:** Derivado de la falta de variables en el patron de consumo del archivo 2004 reutilizamos el mismo codigo para el archivo 2005A_1. Partimos de la premisa en donde ambos archivos fueron fornados a partir de un mismo formato de entrevista inciial. Como exploracion inicial se confirma que contienen la misma informacion y nombres de variables.
+
+**Decisión tomada:** Conservamos el mismo codigo 
+
+**Justificación:**  En una exploracion manual s eencontro que las variables y valores conservan el mismo valor.
+
+**Alternativa descartada:** Volver a crear el codigo desde 0
+
+**Código implementado:**
+
+```python
+    print(f'Suma de valores nulos en EdadInicioTabaco: {df["edadtab"].isna().sum()}')
+    print(f'Suma de valores nulos en FrecuenciaTabaco: {df["tab1fre"].isna().sum()}, Valores: {df["tab1fre"].unique()} ')
+    print(f'Suma de valores nulos en 1FormaAdministracionTabaco: {df["tab1v1"].isna().sum()}, Valores: {df["tab1v1"].unique()} ')
+    print(f'Suma de valores nulos en 2FormaAdministracionTabaco: {df["tab1v2"].isna().sum()}, Valores: {df["tab1v2"].unique()} ')
+    print(f'Suma de valores nulos en 3FormaAdministracionTabaco: {df["tab1v3"].isna().sum()}, Valores: {df["tab1v3"].unique()} ')
+    print(f'Suma de valores nulos en AbstinenciaTabaco: {df["tab1abs"].isna().sum()}, Valores: {df["tab1abs"].unique()} ')
+    print(f'Suma de valores nulos en DosisTabaco: {df["tab1dosi"].isna().sum()} ')
+```
+
+Para evitar tanto codigo en el codigo se muestra las variables que se agregan al codigo.
+
+```python
+def Proc_edad_columns(df):
+    for col in df.columns:
+        if 'edad' in col:
+            df[col] = pd.to_numeric(df[col], errors='coerce')
+    return df
+
+def Mod_data(df):
+    df = Proc_Fecha(df)
+    df = Proc_Centro(df)
+    df = Proc_Estado(df)
+    df = Proc_Drogas(df)
+    df = Proc_TipoUsoDrogas(df)
+    df = Proc_edad_columns(df)
+    return df
+```
+
+Se agrega esta funcion para poder mantener un mismo formato de variable numerica en las variables de edad.
