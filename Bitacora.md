@@ -1378,7 +1378,7 @@ Por ultimo Creamos las variables que se necesitan para el RIECS-SM sin embargo a
 
 **Situación identificada:** Derivado de la falta de variables en el patron de consumo del archivo 2004 reutilizamos el mismo codigo para el archivo 2005A_1. Partimos de la premisa en donde ambos archivos fueron fornados a partir de un mismo formato de entrevista inciial. Como exploracion inicial se confirma que contienen la misma informacion y nombres de variables.
 
-**Decisión tomada:** Conservamos el mismo codigo 
+**Decisión tomada:** Conservamos el mismo codigo
 
 **Justificación:**  En una exploracion manual s eencontro que las variables y valores conservan el mismo valor.
 
@@ -1403,6 +1403,11 @@ def Proc_edad_columns(df):
     for col in df.columns:
         if 'edad' in col:
             df[col] = pd.to_numeric(df[col], errors='coerce')
+
+    for col in df.columns:
+        columnas = df.columns[df.columns.str.contains(r'\d+e$')].tolist()
+        for col in columnas:
+            df[col] = pd.to_numeric(df[col], errors='coerce')
     return df
 
 def Mod_data(df):
@@ -1416,3 +1421,80 @@ def Mod_data(df):
 ```
 
 Se agrega esta funcion para poder mantener un mismo formato de variable numerica en las variables de edad.
+
+## Registro BIT-005
+
+14/12/2026
+
+**Etapa:** Desarrollo de limpieza
+
+**Script:** 4)F1_2005B_1
+
+**Situación identificada:** Partimos de la premisa en donde ambos archivos fueron fornados a partir de un mismo formato de entrevista inciial. Como exploracion inicial se confirma que contienen la misma informacion y algunos nombres de variables.
+
+**Decisión tomada:** Conservamos el mismo codigo
+
+**Justificación:**  En una exploracion manual s eencontro que las variables y valores conservan el mismo valor.
+
+**Alternativa descartada:** Volver a crear el codigo desde 0
+
+**Código implementado:**
+No se implementa nuevo codigo.
+
+## Regitro BIT-006
+
+14/12/2026
+
+**Etapa:** Desarrollo de limpieza
+
+**Script:** 5)F1_2006A_1
+
+**Situación identificada:** Partimos de la premisa en donde ambos archivos fueron fornados a partir de un mismo formato de entrevista inciial. Como exploracion inicial se confirma que contienen la misma informacion y algunos nombres de variables.
+
+**Decisión tomada:** Conservamos el mismo codigo
+
+**Justificación:**  En una exploracion manual s eencontro que las variables y valores conservan el mismo valor.
+
+**Alternativa descartada:** Volver a crear el codigo desde 0
+
+**Código implementado:**
+No se implementa nuevo codigo.
+
+## Registro BIT-007
+
+14/12/2026
+
+**Etapa:** Desarrollo de limpieza
+
+**Script:** 6)F1_2006B_1
+
+**Situación identificada:** Partimos de la premisa en donde ambos archivos fueron fornados a partir de un mismo formato de entrevista inciial. Como exploracion inicial se confirma que contienen la misma informacion y algunos nombres de variables.
+
+**Decisión tomada:** Conservamos el mismo codigo
+
+**Justificación:**  En una exploracion manual s eencontro que las variables y valores conservan el mismo valor.
+
+**Alternativa descartada:** Volver a crear el codigo desde 0
+
+**Código implementado:**
+<span style="color: #ff0000;">En el archivo .sav se encuentra las varaibles centro y estatal pero no un diccionario. Por esta razon se utliza el diccionario de los sitemas apsados pero quedamos en pregutnar sobre este asunto.</span>
+
+## Registro BIT-008
+
+14/12/2026
+
+**Etapa:** Desarrollo de limpieza
+
+**Script:** 7)F1_2007 anual
+
+**Situación identificada:** Partimos de la premisa en donde ambos archivos fueron fornados a partir de un mismo formato de entrevista inciial. Como exploracion inicial se confirma que contienen la misma informacion y algunos nombres de variables.
+
+**Decisión tomada:** Conservamos el mismo codigo
+
+**Justificación:**  En una exploracion manual s eencontro que las variables y valores conservan el mismo valor.
+
+**Alternativa descartada:** Volver a crear el codigo desde 0
+
+**Código implementado:**
+
+Ajuste a los centros y estatales.
